@@ -8,6 +8,16 @@
 
 # PHP Apache Tika
 
+> [!WARNING]
+> **This project is archived and no longer maintained.**
+>
+> Apache Tika provides a simple REST API and command line interface, and AI coding assistants can now generate an
+> integration tailored to your project in minutes, so a dedicated library is no longer necessary.
+>
+> The repository is now read-only: there will be no new releases, bug fixes or security updates. Existing versions
+> remain available on [Packagist](https://packagist.org/packages/vaites/php-apache-tika) under the MIT license, so
+> you are free to keep using them or fork the project.
+
 This tool provides [Apache Tika](https://tika.apache.org) bindings for PHP, allowing to extract text and metadata 
 from documents, images and other formats. 
 
